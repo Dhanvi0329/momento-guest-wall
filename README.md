@@ -13,6 +13,16 @@ PHP 8.1+, MySQL/MariaDB, PDO, HTML, CSS and vanilla JavaScript Fetch API.
 - Admin gallery and photo deletion.
 - Prepared SQL statements, CSRF protection on upload, random filenames and DB transaction cleanup.
 
+
+## Important URLs
+
+| Page | Open Link |
+|---|---|
+| Guest Upload Page | [Open Guest Wall](http://localhost/momento-guest-wall/) |
+| TV Slideshow | [Open Slideshow](http://localhost/momento-guest-wall/slideshow.php) |
+| Admin Login | [Open Admin Panel](http://localhost/momento-guest-wall/admin/login.php) |
+
+
 ## WAMP setup
 1. Extract this folder to `C:\wamp64\www\momento-guest-wall\`.
 2. Start WAMP and identify which database service is running (MySQL or MariaDB).
